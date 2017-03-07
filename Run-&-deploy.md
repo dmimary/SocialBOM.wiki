@@ -1,0 +1,26 @@
+# Installation
+
+## 1. Install mongodb
+
+https://docs.mongodb.com/manual/installation/
+
+## 2. Clone this repository
+
+```git clone git@github.com:pavelsr/SocialBOM.git```
+
+## 3. Run ``sudo dzil install``
+
+I'm using [Dist::Zilla](http://dzil.org/) for package managing
+
+## 4. Development mode
+
+Run ``socialbom`` to start morbo development server
+
+
+# Components used
+
+* MongoDB (database)
+* Mojolicious (Perl framework, as backend)
+* AngularJS (Javascript, frontend)
+* Angular UI Grid (Javascript, frontend)
+* Restangular (Javascript, frontend)

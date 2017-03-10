@@ -10,6 +10,7 @@ Make sure that ``mongod`` is running
 sudo service mongod status
 sudo mongod
 ```
+Without running mongod instance unit tests will fail and you will be unable to install SocialBOM module
 
 ## 2. Clone this repository
 

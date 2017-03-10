@@ -4,6 +4,13 @@
 
 https://docs.mongodb.com/manual/installation/
 
+Make sure that ``mongod`` is running
+
+```
+sudo service mongod status
+sudo mongod
+```
+
 ## 2. Clone this repository
 
 ```git clone git@github.com:pavelsr/SocialBOM.git```

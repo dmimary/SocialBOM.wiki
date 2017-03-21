@@ -32,3 +32,5 @@ Run ``socialbom`` to start morbo development server
 * AngularJS (Javascript, frontend)
 * Angular UI Grid (Javascript, frontend)
 * Restangular (Javascript, frontend)
+
+#Installation in [Cloud9](https://c9.io) 

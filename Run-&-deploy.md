@@ -34,4 +34,4 @@ Run ``socialbom`` to start morbo development server
 * Restangular (Javascript, frontend)
 
 # Installation in [Cloud9](https://c9.io) 
-## 1. "Create new workspace" with [repository](https://github.com/dmimary/SocialBOM)
+## 1. "Create a new workspace" in line "Clone from Git or Mercurial URL" insert [repository](https://github.com/dmimary/SocialBOM)

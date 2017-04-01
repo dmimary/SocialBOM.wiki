@@ -19,9 +19,10 @@ Without running mongod instance unit tests will fail and you will be unable to i
 
 ```git clone git@github.com:pavelsr/SocialBOM.git```
 
-I'm using [Dist::Zilla](http://dzil.org/) for package managing
 
-## 3. ``` cpan install Dist::Zilla ``` 
+## 3. I'm using [Dist::Zilla](http://dzil.org/) for package managing
+
+``` cpan install Dist::Zilla ``` 
 
 ## 4. Run ``dzil install``
 

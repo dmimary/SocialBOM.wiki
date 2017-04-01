@@ -28,8 +28,9 @@ Without running mongod instance unit tests will fail and you will be unable to i
 
 ## 5. Development mode
 
-Run ``socialbom`` to start morbo development server
+Run morbo development server
 
+``socialbom daemon -l http://*:8080``
 
 # Components used
 

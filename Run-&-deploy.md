@@ -19,11 +19,13 @@ Without running mongod instance unit tests will fail and you will be unable to i
 
 ```git clone git@github.com:pavelsr/SocialBOM.git```
 
-## 3. Run ``sudo dzil install``
-
 I'm using [Dist::Zilla](http://dzil.org/) for package managing
 
-## 4. Development mode
+## 3. ``` cpan install Dist::Zilla ``` 
+
+## 4. Run ``dzil install``
+
+## 5. Development mode
 
 Run ``socialbom`` to start morbo development server
 

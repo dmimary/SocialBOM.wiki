@@ -7,8 +7,11 @@ https://docs.mongodb.com/manual/installation/
 Make sure that ``mongod`` is running
 
 ```
-sudo service mongod status
-sudo mongod
+sudo systemctl start mongodb.service
+```
+Or enable automatically when the system starts up
+``` 
+sudo systemctl enable mongodb.service
 ```
 Without running mongod instance unit tests will fail and you will be unable to install SocialBOM module
 

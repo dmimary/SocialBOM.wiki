@@ -40,5 +40,4 @@ Run morbo development server
 * Angular UI Grid (Javascript, frontend)
 * Restangular (Javascript, frontend)
 
-# Installation in [Cloud9](https://c9.io) 
-## 1. "Create a new workspace" in line "Clone from Git or Mercurial URL" insert [repository](https://github.com/dmimary/SocialBOM)
+...
